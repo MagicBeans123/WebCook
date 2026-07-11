@@ -1,0 +1,8 @@
+## 输出格式
+请严格以 JSON 返回，且只包含以下字段：
+- summary (string)：用例模式，动作+名词，简洁中文；登录/注册接口必须分别为「登录」「注册」
+- confidence (number)：0 到 1 之间
+- relation (integer)：0 或 1
+
+示例：
+{"summary": "登录", "confidence": 0.92, "relation": 1}

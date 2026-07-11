@@ -1,0 +1,20 @@
+## 接口背景
+{{ api_background }}
+
+## 用户关注点
+{{ user_focus }}
+
+## 当前接口（首轮：仅基础字段 id / method / path / tags）
+{{ endpoint_info | tojson(indent=2) }}
+
+## 任务
+分析该接口的作用，给出 summary、confidence、relation。
+
+参考示例：
+接口 POST /user/login，关注点「账号注册与登录」
+→ {"summary": "登录", "confidence": 0.92, "relation": 1}
+
+接口 POST /user/register，关注点「账号注册与登录」
+→ {"summary": "注册", "confidence": 0.92, "relation": 1}
+
+{% include "match_api/_output.j2" %}

@@ -1,0 +1,28 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编译后的 Python 文件
+__pycache__/
+*.py[cod]
+*.so
+
+# 日志和数据库
+*.log
+*.sqlite3
+resources/
+
+# 包管理文件（锁文件看情况，一般建议忽略）
+*.egg-info/
+dist/
+build/
+
+# IDE 配置（按需使用）
+.vscode/
+.idea/
+*.swp
+
+# 环境变量（⚠️ 非常重要！不要忽略 .env 的上级目录）
+.env
+*.env

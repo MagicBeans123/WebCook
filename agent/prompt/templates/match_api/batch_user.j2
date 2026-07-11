@@ -1,0 +1,22 @@
+## API 背景
+{{ api_background }}
+
+## 本批接口（共 {{ endpoints | length }} 个）
+{% for ep in endpoints %}
+- id={{ ep.id }} | {{ ep.method }} {{ ep.path }} | tags={{ ep.tags | join(', ') if ep.tags else '无' }}{% if ep.summary %} | doc_summary={{ ep.summary }}{% endif %}
+
+{% endfor %}
+
+## 任务
+为本批每个接口给出 summary，返回 JSON。
+
+## 输出格式（严格遵守）
+```json
+{
+  "endpoints": [
+    {"id": "接口id", "summary": "简洁中文用例名"},
+    ...
+  ]
+}
+```
+必须覆盖本批全部 {{ endpoints | length }} 个 id，且 id 与输入完全一致。
