@@ -1,4 +1,0 @@
----
-alwaysApply: true
-description: the goal of this project is to handle the cold-initialization-problem of a new backend project by pre-handling api document and depending the power of llm to call different api
----
